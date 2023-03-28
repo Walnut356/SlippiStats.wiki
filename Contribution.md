@@ -1,0 +1,1 @@
+I'm not a real programmer so I'm bad at this, but I'll do my best with PRs and such. The only thing I ask is that you run any changes through Black formatter with a line-length of 120.
