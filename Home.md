@@ -26,7 +26,7 @@ Py-slippi-stats originated as a fork of py-slippi, which was meant to be merged 
 
 * Live parsing is no longer supported
 
-* All stats are recorded regardless of adjacent stats (e.g. `hitstun` -> `misc_timer`, no longer requires hitstun bitflag to populate)
+* All slippi file metrics are present in the output regardless of adjacent stats (e.g. `hitstun` -> `misc_timer`, no longer requires hitstun bitflag to populate)
 
 * More robust enums including character-specific states and ground ID's for tournament legal stages.
 
@@ -34,9 +34,9 @@ Py-slippi-stats originated as a fork of py-slippi, which was meant to be merged 
 
 * Some class structures have been flattened (e.g. `slippi.version` -> `slippi_version`, `metadata.player[i].netplay.code` -> `metadata.player[i].connect_code`)
 
-* Parsing code has been heavily modified to maximize speed, with tradeoffs in readability
+* Parsing code has been heavily modified to maximize speed
 
-* Additional dependencies for data processing support (pandas, polars)
+* Additional dependencies for data processing support
 
 * Heavily modified file structure for scalability
 
