@@ -10,7 +10,10 @@ The goal of py-slippi-stats is to provide a set of more useful, accurate, and de
 
 * Stat generation with useful, high detail fields
 
-* ~75% faster replay parsing compared to py-slippi
+* ~70-90% faster replay parsing compared to py-slippi
+
+![image](https://user-images.githubusercontent.com/39544927/234795192-cb72149d-4d07-4d11-b8d5-46d74b143bab.png)
+
 
 * Effortless conversion to Pandas/Polars DataFrames
 
