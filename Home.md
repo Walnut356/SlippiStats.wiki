@@ -17,7 +17,6 @@ The goal of py-slippi-stats is to provide a set of more useful, accurate, and de
 
 * Effortless conversion to Pandas/Polars DataFrames
 
-* 
 
 ## Differences from Py-Slippi
 
